@@ -1,4 +1,7 @@
-package br.com.alura.screenmatch.calcuulo;
+package br.com.alura.screenmatch.calculo;
+import br.com.alura.screenmatch.modelos.Filme;
+import br.com.alura.screenmatch.modelos.Serie;
+import br.com.alura.screenmatch.modelos.Titulo;
 
 public class CalculadoraDeTempo {
     private int tempoTotal;
@@ -7,7 +10,7 @@ public class CalculadoraDeTempo {
         return tempoTotal;
     }
 
-    public void inclui(Filme f){
-        tempoTotal += f.g
+    public void inclui(Titulo t){
+        this.tempoTotal += t.getDuracaoEmMinutos();
     }
 }
